@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "Bvikk+QQUfk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Antoine\\source\\repos\\INSTA-Exercice\\NetAgent\\NetAgent.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Antoine\\.nuget\\packages\\microsoft.data.sqlite.core\\11.0.0\\microsoft.data.sqlite.core.11.0.0.nupkg.sha512",
+    "C:\\Users\\Antoine\\.nuget\\packages\\sqlite\\3.54.1\\sqlite.3.54.1.nupkg.sha512",
+    "C:\\Users\\Antoine\\.nuget\\packages\\sqlitepclraw.core\\3.0.5\\sqlitepclraw.core.3.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}

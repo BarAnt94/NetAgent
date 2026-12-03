@@ -1,0 +1,25 @@
+{
+  "reseaux": [
+    {
+      "ssid",
+      "securite",
+      "mot_de_passe",
+      "sous_reseau",
+      "ip_poste",
+      "scenarios": {
+        "initial": [
+          {
+            "ip",
+            "mac",
+            "nom"
+          }
+        ],
+        "apres": [ "..." ]
+      }
+    }
+  ],
+  "fabricants": {
+    "02:AA:01": "RouteurFictif",
+    "..."
+  }
+}
