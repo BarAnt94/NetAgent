@@ -1,4 +1,6 @@
 ﻿namespace NetAgent;
+using System.Net;
+using System.Text.Json.Nodes;
 /// <summary>Configuration. Les règles de sécurité sont ici, jamais dans le prompt.</summary>
 public static class Config
 {

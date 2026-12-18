@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NetAgent")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+245c65f0aed3655b4fa5a5ef9fd2704d3c8a7fbb")]
 [assembly: System.Reflection.AssemblyProductAttribute("NetAgent")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NetAgent")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

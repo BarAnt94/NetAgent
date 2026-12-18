@@ -20,6 +20,9 @@
   ],
   "fabricants": {
     "02:AA:01": "RouteurFictif",
-    "..."
+    "02:AA:02": "OrdiFictif",
+    "02:AA:03": "ImprimanteFictive",
+    "02:AA:04": "TéléphoneFictif",
+    "02:AA:05": "CaméraFictive"
   }
 }
